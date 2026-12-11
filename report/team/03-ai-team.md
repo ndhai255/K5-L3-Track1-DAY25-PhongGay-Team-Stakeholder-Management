@@ -3,50 +3,47 @@
 > Nộp 1 trang hoặc 1 slide gồm sơ đồ team và bảng thứ tự tuyển.
 
 - **Giai đoạn dự án:** Thử nghiệm (pilot)
-- **Kiến trúc:** Tập trung — **lý do:** Team chỉ có 2 người, cần thống nhất cách xây dựng và đánh giá chatbot. Chưa có nhiều team sản phẩm để nhúng. Mô hình tập trung giúp tận dụng nguồn lực hạn chế, tránh phân mảnh công việc. Hạn chế: phụ thuộc vào phòng tuyển sinh để lấy nội dung FAQ, cần quản lý phối hợp chặt.
+- **Kiến trúc:** Tập trung — **lý do:** Team chỉ có 3 người, cần thống nhất cách xây dựng và đánh giá chatbot. Chưa có nhiều team sản phẩm để nhúng. Mô hình tập trung giúp tận dụng nguồn lực hạn chế, tránh phân mảnh công việc. Hạn chế: phụ thuộc vào phòng tuyển sinh để lấy nội dung FAQ, cần quản lý phối hợp chặt.
 - **Loại team theo Team Topologies:** Stream-aligned — **mục tiêu team sở hữu:** Sở hữu quy trình từ xây dựng bộ FAQ đến khi thí sinh nhận được câu trả lời chính xác qua chatbot. Đầu ra: chatbot trả lời đúng ≥95% câu hỏi FAQ, thời gian phản hồi dưới 5 giây. Phạm vi: toàn bộ vòng đời chatbot gồm thu thập FAQ, huấn luyện, triển khai, giám sát và cập nhật nội dung.
 
 ## Sơ đồ và vai trò
 
 ```
-┌─────────────────────────────────────────────────┐
-│          AI Chatbot Tuyển sinh Team              │
-│              (Stream-aligned)                    │
-├─────────────────────────────────────────────────┤
-│                                                  │
-│  ┌──────────────┐     ┌──────────────────┐      │
-│  │  AI PM       │     │  AI Engineer     │      │
-│  │  (Phong) ✓   │────▶│  (Tuấn Anh) ✓   │      │
-│  └──────┬───────┘     └────────┬─────────┘      │
-│         │                      │                 │
-│         ▼                      ▼                 │
-│  ┌──────────────┐     ┌──────────────────┐      │
-│  │  Content     │     │  Data Engineer   │      │
-│  │  Specialist  │     │  (thiếu, cần     │      │
-│  │  (thiếu) ✗   │     │   sau 6 tháng) ✗ │      │
-│  └──────────────┘     └──────────────────┘      │
-│                                                  │
-│         ┌──────────────────┐                    │
-│         │  QA Specialist   │                    │
-│         │  (thiếu, cần     │                    │
-│         │   sau 6 tháng) ✗ │                    │
-│         └──────────────────┘                    │
-│                                                  │
-│  ✓ = có  ✗ = thiếu                              │
-└─────────────────────────────────────────────────┘
-         ▲ Phối hợp
-         │
-  ┌──────────────┐
-  │  Nhân viên   │
-  │  tư vấn TS   │
-  │  (bên ngoài) │
-  └──────────────┘
+          AI Chatbot Tuyển sinh Team  ·  Stream-aligned
+          ══════════════════════════════════════════════
+
+                    ┌──────────────────┐
+                    │ AI PM            │
+                    │ (Hải) ✓          │
+                    └─────────┬────────┘
+                              │
+             ┌────────────────┴──────────────────┐
+             ▼                                   ▼
+   ┌──────────────────┐              ┌──────────────────┐
+   │ AI Engineer      │◀────────────▶│ FDE              │
+   │ (Phong) ✓        │              │ (Tuấn Anh) ✓     │
+   └─────────┬────────┘              └─────────┬────────┘
+             │ sau 6 tháng                     │ sau 6 tháng
+             ▼                                 ▼
+   ┌──────────────────┐              ┌──────────────────┐
+   │ Data Engineer  ✗ │              │ QA Specialist  ✗ │
+   └──────────────────┘              └──────────────────┘
+
+   Thiếu ngay bây giờ:            Phối hợp bên ngoài team:
+   ┌──────────────────┐              ┌──────────────────┐
+   │ Content          │◀── phối ────▶│ Nhân viên tư vấn │
+   │ Specialist     ✗ │     hợp      │ tuyển sinh       │
+   └──────────────────┘              └──────────────────┘
+   Cung cấp và duyệt bộ FAQ cho AI PM (Hải).
+
+   ✓ = đã có      ✗ = còn thiếu
 ```
 
 | Vai trò | Hiện tại: có / thiếu | Sau 6 tháng: cần có / còn thiếu | Trách nhiệm |
 | --- | --- | --- | --- |
-| AI PM | Có (Phong) | Có | Quản lý dự án, thiết kế bộ FAQ, đo chỉ số hiệu quả, phối hợp stakeholder |
-| AI Engineer | Có (Tuấn Anh) | Có | Phát triển chatbot, tích hợp hệ thống, kiểm thử kỹ thuật, vận hành |
+| AI PM | Có (Hải) | Có | Quản lý dự án, thiết kế bộ FAQ, đo chỉ số hiệu quả, phối hợp stakeholder |
+| AI Engineer | Có (Phong) | Có | Phát triển chatbot, tích hợp hệ thống, kiểm thử kỹ thuật, vận hành |
+| FDE | Có (Tuấn Anh) | Có | Phát triển giao diện chatbot, triển khai lên môi trường test/staging, kiểm thử tích hợp |
 | Content Specialist | Thiếu | Cần có | Xây dựng và cập nhật nội dung FAQ, đảm bảo thông tin tuyển sinh chính xác |
 | Data Engineer | Chưa cần | Còn thiếu | Thiết lập pipeline dữ liệu, quản lý log tương tác, phân tích xu hướng câu hỏi |
 | QA Specialist | Chưa cần | Còn thiếu | Kiểm thử chatbot liên tục, đánh giá chất lượng trả lời khi mở rộng kịch bản |

@@ -20,13 +20,13 @@
 
 R: thực hiện · A: chịu trách nhiệm cuối · C: tham vấn · I: thông báo. Mỗi dòng đúng một A, ít nhất một R; AI không là A. Với việc của dự án, R và A thuộc team; stakeholder chỉ là A ở quyết định thuộc quyền của họ và cần được xác nhận.
 
-| Công việc / quyết định | AI PM (Phong) | AI Engineer (Tuấn Anh) | Nhân viên tư vấn | Phòng CNTT | Trưởng phòng TS |
-| --- | --- | --- | --- | --- | --- |
-| Xây dựng bộ FAQ và kịch bản trả lời | A | R | C | | I |
-| Phát triển chatbot và kiểm thử trên dữ liệu thật | A | R | C | I | |
-| Theo dõi chỉ số pilot và tổng hợp kết quả | A | R | C | | I |
-| Tạm dừng chatbot khi phát hiện trả lời sai | R | A | I | | I |
-| Cho phép tích hợp chatbot vào website trường * | | R | | C | A |
-| Quyết định đưa chatbot vào sử dụng chính thức * | R | I | C | C | A |
+| Công việc / quyết định | AI PM (Hải) | AI Engineer (Phong) | FDE (Tuấn Anh) | Nhân viên tư vấn | Phòng CNTT | Trưởng phòng TS |
+| --- | --- | --- | --- | --- | --- | --- |
+| Xây dựng bộ FAQ và kịch bản trả lời | A | R | R | C | | I |
+| Phát triển chatbot và kiểm thử trên dữ liệu thật | A | R | R | C | I | |
+| Theo dõi chỉ số pilot và tổng hợp kết quả | A | R | I | C | | I |
+| Tạm dừng chatbot khi phát hiện trả lời sai | A | R | I | I | | I |
+| Cho phép tích hợp chatbot vào website trường * | | R | | | C | A |
+| Quyết định đưa chatbot vào sử dụng chính thức * | R | I | | C | C | A |
 
 Pitch cá nhân 3 câu cho stakeholder khác được làm trong buổi: [phiếu nháp](../working/02-pitch-ca-nhan.md).
