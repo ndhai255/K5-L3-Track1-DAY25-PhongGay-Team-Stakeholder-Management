@@ -19,11 +19,11 @@
 
 | Thông tin | Nhóm điền |
 | --- | --- |
-| Tên nhóm | [điền] |
-| Dự án và việc AI hỗ trợ | [điền một câu] |
-| Người dùng trực tiếp và người có quyền quyết định | [điền] |
-| Giai đoạn hiện tại | [ý tưởng, thử nghiệm, đang dùng hoặc giai đoạn phù hợp] |
-| Vấn đề cần xử lý tiếp | [điền một quyết định, trở ngại hoặc khoảng trống đã quan sát] |
+| Tên nhóm | PhongGay |
+| Dự án và việc AI hỗ trợ | AI Chatbot tự động trả lời câu hỏi thường gặp (FAQ) của thí sinh và phụ huynh trên website tuyển sinh đại học, giảm tải cho bộ phận tuyển sinh trong mùa cao điểm |
+| Người dùng trực tiếp và người có quyền quyết định | Thí sinh và phụ huynh (người dùng); Trưởng phòng Tuyển sinh (người quyết định) |
+| Giai đoạn hiện tại | Thử nghiệm (pilot) — prototype đã chạy trên môi trường test, chờ duyệt FAQ và tích hợp website |
+| Vấn đề cần xử lý tiếp | Chưa có người phối hợp từ phòng tuyển sinh để duyệt bộ FAQ, dẫn đến tiến độ bị chậm; cần xin phê duyệt pilot từ Trưởng phòng |
 | Thành viên và đóng góp | [Thông tin nhóm](TEAM.md) |
 
 Ghi số liệu đã đo kèm nguồn hoặc bối cảnh đo. Với điều chưa biết, ghi giả định và cách xác minh. Mở [hướng dẫn thực hành](docs/huong-dan-thuc-hanh.md) để làm từng bước và dùng [bài mẫu xuyên suốt](docs/vi-du-xuyen-suot.md) khi cần xem một đầu ra đã điền.
